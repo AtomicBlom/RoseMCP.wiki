@@ -34,4 +34,7 @@ in its menu is what stops the broker and, with it, every worker.
 Under the workspaces is a card per debug session — what is being debugged, whether its target is
 running or held and at what, which XAML framework it runs and whether a provider is resident in it,
 and how long ago it last said anything. `GET /admin/sessions` returns the same. **Inspect** on a
-card opens the inspector on it.
+card opens the [inspector](The-inspector) on it.
+
+Diagrams of both arrangements, including where the live-app host, the XAML tap and the inspector
+sit, are on [Architecture](Architecture).
