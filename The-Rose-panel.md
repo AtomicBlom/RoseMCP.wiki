@@ -17,7 +17,9 @@ than in a window of ours, so it works whether or not a tray is running (see
   usual. There is no keyboard shortcut to collide with the app's own.
 - **It sits in the app's diagnostics layer**, above the app's content, so nothing is added to the
   app's visual tree.
-- **It fades when the pointer is away from it**, and so do the outlines it draws.
+- **It stays out of the way.** The toolbar dims while nothing is happening and the pointer is
+  elsewhere, and comes back to full strength when the pointer reaches it or while Select, Rulers or
+  Magnify is on. A selection's outline fades the same way.
 
 ## The buttons
 
@@ -26,7 +28,7 @@ From left to right:
 | Button | What it does |
 |---|---|
 | **Grip** | Drag to move the panel. It stays inside the window. |
-| **Rose** | Marks the panel as RoseMCP's. |
+| **Rose mark** | Not a button: it shows that the toolbar is RoseMCP's rather than part of the app. |
 | **Idle** | Stops capturing clicks, so the app gets them again. The selection stays. |
 | **Select element** | Your next click in the app picks the element under it instead of reaching the app. |
 | **Rulers** | Shows the selected element's size, margin and padding, and measures from it to whatever the pointer is over. |
